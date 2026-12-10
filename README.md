@@ -64,9 +64,23 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Naver Corp. is South Korea's largest internet company, operating the Naver search portal, Naver Webtoon, Naver Pay, Naver Maps, Naver Shopping, WORKS Mobile, and the LINE messenger platform (jointly with SoftBank via LY Corporation). Naver runs two distinct public developer surfaces: Naver Developers (developers.naver.com) which hosts Naver's classic Open APIs — Search (blog, news, book, encyclopedia, café, knowledge, web, image, shop, doc), Papago N2MT translation, Naver Login (OAuth 2.0), Naver Maps geocoding and static map, Datalab trend, CAPTCHA, and SmartEditor; and Naver Cloud Platform (www.ncloud.com) — Naver's IaaS / PaaS offering with Compute (Server, Container, Functions), Storage (Object, Block, File), Network (VPC, CDN+, Global Edge), AI (CLOVA Speech, CLOVA OCR, Papago, HyperCLOVA X), Maps, SENS (SMS / push messaging), Cloud Search, and Certificate Manager.
+Naver Corp. is South Korea's largest internet company,
+operating the Naver search portal, Naver Webtoon, Naver Pay,
+Naver Maps, Naver Shopping, WORKS Mobile, and the LINE
+messenger platform (jointly with SoftBank via LY Corporation).
+Naver runs two distinct public developer surfaces: Naver
+Developers (developers.naver.com) which hosts Naver's classic
+Open APIs — Search (blog, news, book, encyclopedia, café,
+knowledge, web, image, shop, doc), Papago N2MT translation,
+Naver Login (OAuth 2.0), Naver Maps geocoding and static map,
+Datalab trend, CAPTCHA, and SmartEditor; and Naver Cloud
+Platform (www.ncloud.com) — Naver's IaaS / PaaS offering with
+Compute (Server, Container, Functions), Storage (Object,
+Block, File), Network (VPC, CDN+, Global Edge), AI (CLOVA
+Speech, CLOVA OCR, Papago, HyperCLOVA X), Maps, SENS (SMS /
+push messaging), Cloud Search, and Certificate Manager.
 
-**Areas:** Search · Translation · Maps · Cloud Platform · Artificial Intelligence · South Korea · Authentication · SMS · OCR · Webtoon
+**Areas:** Search · Translation · Maps · Cloud Platform · Artificial Intelligence · South Korea · OAuth · SMS · OCR · Webtoon · Authentication
 
 ## Naver on APIs.io
 
@@ -127,19 +141,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.navercorp.com/)
 - [Blog](https://d2.naver.com/d2.atom)
+- [Privacy policy](https://www.navercorp.com/policy/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 11.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 10.6** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 72.3 |
+| Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
 **Agent readiness 0.6** — human-only
 
@@ -164,8 +179,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 4.7** — Telecommunications
+**Regulatory alignment 0.0** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/naver/](https://apis.io/providers/naver/).
 
