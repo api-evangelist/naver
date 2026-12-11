@@ -86,7 +86,7 @@ push messaging), Cloud Search, and Certificate Manager.
 
 Everything profiled for Naver is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/naver/](https://apis.io/providers/naver/)** — or go straight to one of the APIs or properties below.
 
-### APIs (18)
+### APIs (23)
 
 - [Naver Search Open API](https://apis.io/apis/naver/search/) — Naver Search API returns search results across Naver's catalogs: blog, news, book, encyclopedia, café article, knowledge-in (Kin), web document, image,…
 - [Naver Papago Translation (N2MT) API](https://apis.io/apis/naver/papago-translation/) — Papago is Naver's neural machine translation service. The Papago N2MT API performs text translation across Korean, English, Japanese, Chinese (Simplified /…
@@ -106,15 +106,33 @@ Everything profiled for Naver is published on APIs.io rather than in this reposi
 - [Naver Cloud Object Storage API](https://apis.io/apis/naver/object-storage/) — Object Storage is Naver Cloud Platform's S3-compatible object store for unstructured data, with public read / versioning / lifecycle / CDN-origin support.
 - [Naver Cloud Server (Compute) API](https://apis.io/apis/naver/server/) — Server is Naver Cloud Platform's IaaS compute service, with VPC and Classic deployments, GPU and bare-metal options, and standard create / scale / snapshot…
 - [Naver Cloud CDN+ / Global Edge API](https://apis.io/apis/naver/cdn-plus/) — CDN+ and Global Edge are Naver Cloud Platform's Korean and global content delivery services, with cache configuration, purge, and traffic-reporting APIs.
+- [Naver Clova API](https://apis.io/apis/naver/naver-clova-api/) — Naver A.I platform and APIs
+- [Naver Maps API](https://apis.io/apis/naver/naver-maps-api/) — Naver Mpas JS, geocode, static map APIs
+- [Naver Naver Login API](https://apis.io/apis/naver/naver-naver-login-api/) — Login with Naver Id
+- [Naver Naver Services API](https://apis.io/apis/naver/naver-naver-services-api/) — Naver data trend, search, shorten url, captcha APIs
+- [Naver Papago API](https://apis.io/apis/naver/naver-papago-api/) — Naver Machine Learning Translation APIs
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Naver Agentic Access](https://apis.io/agentic-access/naver/naver-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Naver API Rules](https://apis.io/rules/naver/naver-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Naver Authentication](https://apis.io/security/naver/naver-authentication/)
 - [Naver Domain Security](https://apis.io/security/naver/naver-domain-security/)
 
 #### Plans and pricing (1)
